@@ -7,8 +7,7 @@ import {
   createExampleBodySchema,
   exampleUuidv7Schema,
   listExamplesQuerySchema,
-  UpdateExampleBody,
-  updateExampleBodySchema
+  UpdateExampleBody
 } from '@/api/schemas/example.schemas'
 import { HttpStatus } from '@/api/shared/http-status'
 

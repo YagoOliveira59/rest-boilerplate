@@ -1,4 +1,4 @@
-import { ExampleInactiveError, ExampleValidationError } from '@/core/domain/example/entity/example.errors'
+import { ExampleInactiveError } from '@/core/domain/example/entity/example.errors'
 import { ExampleProps, IExample } from '@/core/domain/example/entity/example.interfaces'
 import UUIDv7 from '@/core/domain/value-objects/uuid/uuid'
 import TextValidator from '@/core/validators/text-validator/text-validator'

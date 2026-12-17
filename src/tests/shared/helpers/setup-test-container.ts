@@ -1,8 +1,9 @@
 import 'reflect-metadata'
-import { container } from 'tsyringe'
 import { mockDeep } from 'jest-mock-extended'
+import { container } from 'tsyringe'
 
 import { IExampleRepository } from '@/core/domain/example/repository/example.repository.interfaces'
+import ExternalId from '@/core/domain/value-objects/external-id/external-id'
 import { ICacheProvider } from '@/core/providers/cache/cache.provider.interfaces'
 import { IMessagingProvider } from '@/core/providers/messaging/messaging.provider.interfaces'
 
@@ -53,10 +54,8 @@ export function setupTestContainer() {
  * TODO: Update the operatorId format if your ExternalId uses a different format.
  */
 export function createMockAuditContext(): AuditContext {
-  const { ExternalId } = require('@/core/domain/value-objects/external-id/external-id')
-
   return {
-    operator: new ExternalId.default('507f1f77bcf86cd799439011'),
+    operator: new ExternalId('507f1f77bcf86cd799439011'),
     traceId: 'test-trace-id',
     originAction: 'TEST_ACTION'
   }

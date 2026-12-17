@@ -12,7 +12,9 @@ export default class ListExamplesUseCase {
   ) {}
 
   async execute(input: InputListExamplesDto): Promise<OutputListExamplesDto> {
-    const examples = await this.exampleRepository.findAll({ active: input.active })
+    const examples = await this.exampleRepository.findAll({
+      ...(input.active !== undefined && { active: input.active })
+    })
 
     return examples.map((e) => this.exampleMapper.toCommonDto(e))
   }

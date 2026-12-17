@@ -20,8 +20,8 @@ import ExampleCommonDtoMapper from '@/core/use-cases/example/shared/example.comm
 
 import PrismaClientProvider from '@/infra/database/prisma/client.prisma'
 import PrismaTransactionWrapper from '@/infra/database/prisma/helpers/prisma.transaction-wrapper'
-import ExampleRepositoryMapper from '@/infra/database/repositories/example/example.repository.mapper'
 import ExampleRepository from '@/infra/database/repositories/example/example.repository'
+import ExampleRepositoryMapper from '@/infra/database/repositories/example/example.repository.mapper'
 import RedisProvider from '@/infra/providers/cache/redis.provider'
 import PubSubProvider from '@/infra/providers/messaging/pubsub.provider'
 import ApiExpress from '@/infra/web/express'

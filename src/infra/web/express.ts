@@ -30,6 +30,7 @@ import SwaggerConfig from '@/main/config/swagger.config'
 export default class ApiExpress {
   public readonly app: Express
 
+  // eslint-disable-next-line max-params -- composition root: one injected router per resource
   constructor(
     @inject(LoggerConfig) private readonly loggerConfig: LoggerConfig,
     @inject(EnvConfig) private readonly envConfig: EnvConfig,

@@ -8,7 +8,7 @@ A production-ready REST API boilerplate built with **Clean Architecture**, **Typ
 
 | Layer | Technology |
 |---|---|
-| **Runtime** | Node.js ~22.17, pnpm ~10.14 |
+| **Runtime** | Node.js ~24.19, pnpm ~10.14 |
 | **Framework** | Express 5 |
 | **Language** | TypeScript 5.9 (strict mode) |
 | **ORM / DB** | Prisma 6 + PostgreSQL 17 |
@@ -72,7 +72,7 @@ src/
 
 ## Prerequisites
 
-- **Node.js** ~22.17 (`nvm use` if you have nvm installed)
+- **Node.js** ~24.19 (`nvm use` if you have nvm installed)
 - **pnpm** ~10.14 (`npm install -g pnpm`)
 - **Docker + Docker Compose** (for local infrastructure)
 
