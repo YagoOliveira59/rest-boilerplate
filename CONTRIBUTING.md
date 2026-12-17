@@ -28,7 +28,7 @@ pnpm lint:fix
 Follow [Conventional Commits](https://www.conventionalcommits.org/):
 
 ```
-feat: add subscription entity
+feat: add order entity
 fix: handle null description in example mapper
 refactor: extract common validation logic
 test: add integration tests for create-example use case

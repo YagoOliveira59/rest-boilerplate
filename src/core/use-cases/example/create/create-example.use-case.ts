@@ -8,7 +8,6 @@ import type { BasePayload, IMessagingProvider } from '@/core/providers/messaging
 import { InputCreateExampleDto, OutputCreateExampleDto } from '@/core/use-cases/example/create/create-example.dto'
 import { ExampleEventPayload } from '@/core/use-cases/example/shared/example.common-dto'
 import ExampleCommonDtoMapper from '@/core/use-cases/example/shared/example.common-dto.mapper'
-import { ExampleAlreadyExistsError } from '@/core/use-cases/example/shared/example.use-cases.errors'
 
 import { AuditContext } from '@/infra/database/prisma/helpers/audit.interfaces'
 

@@ -27,7 +27,7 @@ export default class PubSubProvider implements IMessagingProvider {
 
     this.defaultTopic = env.PUBSUB_EVENTS_TOPIC
     this.pubsub = new PubSub({
-      projectId: env.PUBSUB_PROJECT_ID,
+      ...(env.PUBSUB_PROJECT_ID && { projectId: env.PUBSUB_PROJECT_ID }),
       ...(env.PUBSUB_EMULATOR_HOST && { apiEndpoint: env.PUBSUB_EMULATOR_HOST })
     })
   }
