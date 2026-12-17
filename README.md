@@ -233,3 +233,9 @@ Adapt `src/core/services/authorization/auth.service.ts` for your auth strategy.
 | `OTEL_FORCE_TRACE_HEADER` | `x-force-trace` | Header to force-sample a request |
 
 Send `x-force-trace: true` to always capture a trace for debugging.
+
+---
+
+## License
+
+MIT. See [LICENSE](LICENSE).
